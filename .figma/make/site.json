@@ -1,0 +1,10 @@
+{
+  "description": "Coordinates agricultural operations for farming cooperatives, enabling farmers and managers to plan crops, schedule harvests, track produce collection, and manage bulk sales in one integrated platform.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
